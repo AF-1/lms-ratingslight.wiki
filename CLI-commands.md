@@ -1,10 +1,10 @@
 ## The *setrating* command
 
-* `['ratingslight', 'setrating', 'trackid', 'rating', 'incremental']` (expects a rating value in the range of **0 to 5**, half-star ratings supported)
-* `['ratingslight', 'setratingpercent', 'trackid', 'rating', 'incremental']` (expects a rating value in the range of **0 to 100**)
+* `['ratingslight', 'setrating', 'trackid', 'rating', 'incremental']`<br>The **setrating** command expects a rating value in the range of **0 to 5**. Half-star ratings like 3.5 are supported. Use a decimal point, not a comma.
+* `['ratingslight', 'setratingpercent', 'trackid', 'rating', 'incremental']`<br> The **setrating*percent*** command expects a rating value in the range of **0 to 100**.
 
 
-Example: the command `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.5']` will store a rating value of 70 (3.5 stars * 20) in the database for the track with the track_id:12345.
+*Example*:<br>The command `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.5']` will store a rating value of 70 (3.5 stars * 20) in the database for the track with the track_id:12345.
 <br><br><br>
 
 ## Incremental rating
