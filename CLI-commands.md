@@ -8,6 +8,7 @@ Example: the command `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.
 <br><br>
 
 <br>
+
 ## incremental rating
 
 Use the incremental parameter with **+** or **-** to **add/subtract** a rating value to/from the **current** rating value.
