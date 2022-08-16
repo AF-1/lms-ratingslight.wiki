@@ -1,4 +1,4 @@
-## setrating cli command
+## The *setrating* command
 
 * `['ratingslight', 'setrating', 'trackid', 'rating', 'incremental']` (expects a rating value in the range of 0 to 5, half-star ratings supported)
 * `['ratingslight', 'setratingpercent', 'trackid', 'rating', 'incremental']` (expects a rating value in the range of 0 to 100)
@@ -7,7 +7,7 @@
 Example: the command `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.5']` will store a rating value of 70 (3.5 stars * 20) in the database for the track with the track_id:12345.
 <br><br><br>
 
-## incremental rating
+## Incremental rating
 
 Use the incremental parameter with **+** or **-** to **add/subtract** a rating value to/from the **current** rating value.
 
