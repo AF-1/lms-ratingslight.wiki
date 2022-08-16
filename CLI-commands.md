@@ -1,0 +1,25 @@
+## setrating cli command
+
+* `['ratingslight', 'setrating', 'trackid', 'rating', 'incremental']` (expects a rating value in the range of 0 to 5, half-star ratings supported)
+* `['ratingslight', 'setratingpercent', 'trackid', 'rating', 'incremental']` (expects a rating value in the range of 0 to 100)
+
+
+Example: the command `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.5']` will store a rating value of 70 (3.5 stars * 20) in the database for the track with the track_id:12345.
+<br><br>
+
+<br>
+## incremental rating
+
+Use the incremental parameter with **+** or **-** to **add/subtract** a rating value to/from the **current** rating value.
+
+*Example 1*: the command `['ratingslight', 'setrating', 'track_id:12345', 'rating:1', 'incremental:+']` will add 1 star to the current rating value of the track with the track_id:12345.
+
+*Example 2*: You could use incremental rating changes with the KidsPlay plugin. Map this command to a button on your Boom or Radio to increase the current track's rating by 1 star (replace + with - to decrease rating):
+`ratingslight setrating track_id:{CURRENT_TRACK_ID} rating:1 incremental:+;`
+<br><br>
+
+## Subscribing to rating changes
+
+You can also **get notified of track rating changes** by *subscribing* to
+* *applets*: `/slim/ratingslightchangedratingupdate`
+* *plugins*: `['ratingslight', 'changedrating']`
