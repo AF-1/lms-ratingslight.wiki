@@ -15,6 +15,7 @@ Use the incremental parameter with **+** or **-** to **add/subtract** a rating v
 
 *Example 2*: You could use incremental rating changes with the KidsPlay plugin. Map this command to a button on your Boom or Radio to increase the current track's rating by 1 star (replace + with - to decrease rating):
 `ratingslight setrating track_id:{CURRENT_TRACK_ID} rating:1 incremental:+;`
+
 <br><br><br>
 
 ## Subscribing to rating changes
