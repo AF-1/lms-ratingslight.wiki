@@ -5,9 +5,7 @@
 
 
 Example: the command `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.5']` will store a rating value of 70 (3.5 stars * 20) in the database for the track with the track_id:12345.
-<br><br>
-
-<br>
+<br><br><br>
 
 ## incremental rating
 
@@ -17,7 +15,7 @@ Use the incremental parameter with **+** or **-** to **add/subtract** a rating v
 
 *Example 2*: You could use incremental rating changes with the KidsPlay plugin. Map this command to a button on your Boom or Radio to increase the current track's rating by 1 star (replace + with - to decrease rating):
 `ratingslight setrating track_id:{CURRENT_TRACK_ID} rating:1 incremental:+;`
-<br><br>
+<br><br><br>
 
 ## Subscribing to rating changes
 
