@@ -10,7 +10,7 @@
 *Example*:<br>The commands `['ratingslight', 'setratingpercent', 'track_id:12345', 'rating:70']` and `['ratingslight', 'setrating', 'track_id:12345', 'rating:3.5']` will both store a rating value of 70 (3.5 stars * 20) in the database for the track with the track id 12345.
 <br><br><br>
 
-## Incremental rating
+## Set incremental rating
 
 Use the incremental parameter with **+** or **-** to **add/subtract** a rating value to/from the **current** rating value.
 
@@ -21,6 +21,11 @@ The command `['ratingslight', 'setratingpercent', 'track_id:12345', 'rating:20',
 *Example 2*:<br>
 You could use incremental rating changes with the **KidsPlay** plugin. Map this command to a button on your Boom or Radio to decrease the current track's rating by 1 star:<br>
 `ratingslight setratingpercent track_id:{CURRENT_TRACK_ID} rating:20 incremental:-;`
+<br><br><br>
+
+## The *getrating* command
+
+`['ratingslight', 'getrating', 'trackid']`<br> Use the `getrating` command to retrieve the rating value (in the range of **0 to 100**) for a track.
 
 <br><br><br>
 
@@ -29,3 +34,4 @@ You could use incremental rating changes with the **KidsPlay** plugin. Map this 
 You can also **get notified of track rating changes** in plugins and applets by *subscribing* to
 * *applets*: `/slim/ratingslightchangedratingupdate`
 * *plugins*: `['ratingslight', 'changedrating']`
+<br>
