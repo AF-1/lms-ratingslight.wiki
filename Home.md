@@ -2,6 +2,6 @@ Ratings Light Wiki
 ===
 <br>
 
-## [CLI commands](https://github.com/AF-1/lms-ratingslight/wiki/CLI-commands)
+## [External API](https://github.com/AF-1/lms-ratingslight/wiki/External-API)
 
-Notes on available CLI commands
+See which commands and notifications RL offers for external apps, plugins and applets.
