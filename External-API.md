@@ -1,4 +1,6 @@
-Ratings Light offers a few commands and notifications for external apps, plugins and applets. They are standard LMS requests, so they work with JSON-RPC (`POST http://<server>:9000/jsonrpc.js`), the LMS CLI and plugin code. For general tips, e.g. how to check if a command is available, see the [External API overview](https://github.com/AF-1/sobras/wiki/External-API-Overview).
+Ratings Light offers a few commands and notifications for external apps, plugins and applets. They are standard LMS requests, so they work with JSON-RPC (`POST http://<server>:9000/jsonrpc.js`), the LMS CLI and plugin code.
+
+See also: [all plugins with an external API](https://github.com/AF-1/sobras/wiki/External-API-Overview)
 
 The examples use JSON-RPC. The first element of `params` is the player ID. Use `-` for commands that do not need a player.
 
