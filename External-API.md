@@ -70,7 +70,7 @@ Example for the **KidsPlay** plugin. Map this command to a button on your Boom o
 - The result contains the value as stored, without rounding. `getrating` returns values rounded to half-star steps, see `rawratingpercentage` there.
 - Invalid rating values are rejected and logged as errors.
 - Only tracks that are part of the LMS library can be rated. Dead or moved tracks and remote tracks that are not part of an online library are rejected.
-- Ratings cannot be set or read while a library scan is running.
+- Not available while a library scan is running. The rating is not changed and the response contains `scanning:1`. Players and Material show a short notice.
 
 <br><br>
 
@@ -98,6 +98,7 @@ Notes:
 - Unrated tracks have a rating of 0.
 - `rating`, `ratingpercentage` and the previous rating values are rounded to half-star steps. If the stored value is not a multiple of 10, e.g. 73, `rawratingpercentage` contains the exact value.
 - To get the ratings of many tracks at once, use the standard queries `titles` or `songinfo` with `tags:R`. They return the rating, but not `lastrated` and `previousrating`. Only `getrating` provides those.
+- While a library scan is running, this command returns the stored values (rating, previous rating, last rated) read from the persistent table, plus `scanning:1`. Treat the values as provisional: a rating of `0` can also mean the track has not been recorded yet. If the track ID is not found, only `scanning:1` is returned.
 
 <br><br>
 
@@ -133,6 +134,7 @@ Notes:
 - A player is optional. If you pass one, RL shows a message on that player (and in Material) when done.
 - RL does not send rating change notifications for tracks rated this way. Reload the ratings of the album afterwards, e.g. with `titles` and `tags:R`.
 - Unknown album IDs and invalid values return an error.
+- Not available while a library scan is running. Returns `count:0` and `scanning:1`.
 
 <br><br>
 
@@ -167,6 +169,7 @@ Notes:
 - A player is optional. If you pass a player ID, the virtual library of that player is applied.
 - For `genre`, `year` and `decade` the track IDs are a random selection. For the other types the order is not defined.
 - Missing or invalid parameters return an error.
+- Not available while a library scan is running. Returns `count:0` and `scanning:1`.
 
 <br>
 
